@@ -6,18 +6,16 @@ Usé **Claude (Anthropic)** como tutor y asistente durante todo el proyecto. Esc
 
 | Herramienta | Etapas en las que se usó |
 |---|---|
-| Claude (Anthropic) | Ayuda en todo el desarrollo (frontend, backend y base de datos), los diagramas, la documentación (ABP, Wiki, README, póster) y la preparación de la defensa. |
+| Claude (Anthropic) | Ayuda en todo el desarrollo (frontend, backend y base de datos), los diagramas, la documentación (ABP, Wiki, README, póster) |
 
 ## Para qué la usé
 
 - Entender conceptos de Django REST Framework (APIView, serializers, códigos de estado) y de Angular (componentes, servicios, signals, rutas hijas, formularios reactivos).
 - Revisar mi código y encontrar errores, por ejemplo rutas mal escritas, códigos de estado incorrectos y problemas de Git.
 - Que me escribiera algunas partes del código cuando me trabé; en esos casos le pedí que me explicara línea por línea.
-- Generar el script de la base de datos con `pg_dump` y verificarlo restaurándolo.
-- Mejorar el panel de métricas del administrador y corregir problemas de accesibilidad, W3C y Lighthouse.
-- Implementar cancelar y reprogramar turnos desde el panel del paciente, la regla de que una persona no pueda tener dos turnos superpuestos, los tests del backend, y pasar el diseño de la maqueta al frontend en Angular.
-- Redactar el README y borradores de la documentación: documento ABP, páginas de la Wiki y texto del póster.
-- Diseñar la maqueta estática y los diagramas (componentes, secuencia, BPMN, casos de uso), que después revisé contra el código real.
+- Implementar cancelar y reprogramar turnos desde el panel del paciente, la regla de que una persona no pueda tener dos turnos superpuestos, y pasar el diseño de la maqueta al frontend en Angular.
+- Redactar el README: documento ABP, páginas de la Wiki y texto del póster.
+- Diseñar la maqueta estática y los diagramas, que después revisé contra el código real.
 
 ## Qué decidí y hice yo
 
